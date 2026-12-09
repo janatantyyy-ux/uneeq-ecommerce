@@ -1,0 +1,2558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>MIRA | Beauty & Self-Care</title>
+
+    <meta
+        name="description"
+        content="Shop thoughtful beauty and self-care essentials at MIRA."
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+    <!-- =========================================
+         ANNOUNCEMENT BAR
+    ========================================== -->
+
+    <div class="announcement-bar">
+        <p>
+            Complimentary shipping on test orders over $60
+        </p>
+
+        <span>
+            SANDBOX STORE · NO REAL PAYMENTS
+        </span>
+    </div>
+
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <button
+                type="button"
+                class="mobile-menu-button"
+                id="mobile-menu-button"
+                aria-label="Open navigation"
+            >
+                ☰
+            </button>
+
+
+            <button
+                type="button"
+                class="brand-button"
+                data-view-link="home"
+                aria-label="MIRA homepage"
+            >
+                MIRA<span>.</span>
+            </button>
+
+
+            <nav
+                class="main-navigation"
+                id="main-navigation"
+                aria-label="Main navigation"
+            >
+
+                <button
+                    type="button"
+                    class="navigation-link active"
+                    data-view-link="home"
+                >
+                    Home
+                </button>
+
+                <button
+                    type="button"
+                    class="navigation-link"
+                    data-view-link="shop"
+                >
+                    Shop All
+                </button>
+
+                <button
+                    type="button"
+                    class="navigation-link"
+                    data-category-link="Skincare"
+                >
+                    Skincare
+                </button>
+
+                <button
+                    type="button"
+                    class="navigation-link"
+                    data-category-link="Body"
+                >
+                    Body
+                </button>
+
+                <button
+                    type="button"
+                    class="navigation-link"
+                    data-category-link="Hair"
+                >
+                    Hair
+                </button>
+
+                <button
+                    type="button"
+                    class="navigation-link"
+                    data-category-link="Gift Sets"
+                >
+                    Gifts
+                </button>
+
+            </nav>
+
+
+            <div class="header-actions">
+
+                <button
+                    type="button"
+                    class="header-action"
+                    id="search-focus-button"
+                    aria-label="Search products"
+                >
+                    <span>⌕</span>
+                    <small>Search</small>
+                </button>
+
+
+                <button
+                    type="button"
+                    class="header-action"
+                    id="account-button"
+                    aria-label="Account"
+                >
+                    <span>♙</span>
+                    <small id="account-label">
+                        Account
+                    </small>
+                </button>
+
+
+                <button
+                    type="button"
+                    class="header-action cart-header-button"
+                    id="cart-button"
+                    aria-label="Open shopping bag"
+                >
+                    <span>▢</span>
+                    <small>Bag</small>
+
+                    <strong id="cart-count">
+                        0
+                    </strong>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         MAIN APPLICATION
+    ========================================== -->
+
+    <main id="main-content">
+
+        <!-- =====================================
+             HOME VIEW
+        ====================================== -->
+
+        <section
+            class="page-view active-view"
+            id="home-view"
+            data-view="home"
+        >
+
+            <!-- HERO -->
+
+            <section class="store-hero">
+
+                <div class="hero-copy">
+
+                    <p class="eyebrow">
+                        THOUGHTFUL EVERYDAY CARE
+                    </p>
+
+                    <h1>
+                        Everyday rituals,
+                        <em>made better.</em>
+                    </h1>
+
+                    <p class="hero-description">
+                        Thoughtful beauty and self-care essentials
+                        designed for slower, more intentional routines.
+                    </p>
+
+
+                    <div class="hero-actions">
+
+                        <button
+                            type="button"
+                            class="primary-button"
+                            data-view-link="shop"
+                        >
+                            Shop new arrivals
+                        </button>
+
+                        <button
+                            type="button"
+                            class="text-button"
+                            data-category-link="Skincare"
+                        >
+                            Explore skincare
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+
+                    <div class="hero-details">
+
+                        <div>
+                            <strong>Test checkout</strong>
+                            <span>No real payment is processed</span>
+                        </div>
+
+                        <div>
+                            <strong>Customer accounts</strong>
+                            <span>Private orders and history</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual">
+
+                    <div class="hero-image-frame">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1400&q=88"
+                            alt="Minimal skincare products arranged on a neutral surface"
+                        >
+
+                        <div class="hero-product-note">
+                            <span>01</span>
+
+                            <div>
+                                <strong>
+                                    Daily essentials
+                                </strong>
+
+                                <small>
+                                    Simple products for thoughtful routines.
+                                </small>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="floating-note">
+                        <span>✦</span>
+
+                        <p>
+                            Beauty that fits into
+                            real everyday life.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CATEGORY STRIP -->
+
+            <section class="category-section">
+
+                <div class="section-title-row">
+
+                    <div>
+                        <p class="eyebrow">
+                            FIND YOUR ROUTINE
+                        </p>
+
+                        <h2>
+                            Shop by category
+                        </h2>
+                    </div>
+
+                    <button
+                        type="button"
+                        class="text-button"
+                        data-view-link="shop"
+                    >
+                        View everything
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+
+                <div class="category-grid">
+
+                    <button
+                        type="button"
+                        class="category-card category-skincare"
+                        data-category-link="Skincare"
+                    >
+                        <span>01</span>
+
+                        <div>
+                            <h3>Skincare</h3>
+                            <p>
+                                Cleansers, treatments,
+                                and daily hydration.
+                            </p>
+                        </div>
+
+                        <strong>Explore →</strong>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="category-card category-body"
+                        data-category-link="Body"
+                    >
+                        <span>02</span>
+
+                        <div>
+                            <h3>Body</h3>
+                            <p>
+                                Everyday moisture and
+                                slow self-care rituals.
+                            </p>
+                        </div>
+
+                        <strong>Explore →</strong>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="category-card category-hair"
+                        data-category-link="Hair"
+                    >
+                        <span>03</span>
+
+                        <div>
+                            <h3>Hair</h3>
+                            <p>
+                                Thoughtful essentials
+                                for wash day and beyond.
+                            </p>
+                        </div>
+
+                        <strong>Explore →</strong>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="category-card category-gifts"
+                        data-category-link="Gift Sets"
+                    >
+                        <span>04</span>
+
+                        <div>
+                            <h3>Gift Sets</h3>
+                            <p>
+                                Curated MIRA rituals
+                                ready to share.
+                            </p>
+                        </div>
+
+                        <strong>Explore →</strong>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- FEATURED PRODUCTS -->
+
+            <section class="featured-section">
+
+                <div class="section-title-row">
+
+                    <div>
+                        <p class="eyebrow">
+                            MIRA FAVORITES
+                        </p>
+
+                        <h2>
+                            The everyday edit
+                        </h2>
+
+                        <p class="section-description">
+                            A considered collection of products
+                            made for simple daily care.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="product-grid"
+                    id="featured-product-grid"
+                ></div>
+
+
+                <div
+                    class="products-loading"
+                    id="featured-loading"
+                >
+                    <span></span>
+                    Loading MIRA favorites...
+                </div>
+
+            </section>
+
+
+            <!-- EDITORIAL BANNER -->
+
+            <section class="editorial-banner">
+
+                <div class="editorial-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=1400&q=88"
+                        alt="Minimal beauty products in neutral packaging"
+                    >
+
+                </div>
+
+
+                <div class="editorial-copy">
+
+                    <p class="eyebrow">
+                        THE MIRA APPROACH
+                    </p>
+
+                    <h2>
+                        Less clutter.
+                        <em>More intention.</em>
+                    </h2>
+
+                    <p>
+                        MIRA brings together everyday beauty
+                        essentials in a calm, easy-to-shop space.
+                        Build a routine that feels like yours.
+                    </p>
+
+                    <button
+                        type="button"
+                        class="dark-button"
+                        data-view-link="shop"
+                    >
+                        Discover the collection
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- SERVICE VALUES -->
+
+            <section class="values-section">
+
+                <article>
+                    <span>01</span>
+                    <h3>Secure test checkout</h3>
+                    <p>
+                        MIRA uses a clearly marked sandbox payment
+                        flow. No real card is charged.
+                    </p>
+                </article>
+
+                <article>
+                    <span>02</span>
+                    <h3>Your own account</h3>
+                    <p>
+                        Create an account to place test orders
+                        and privately view order history.
+                    </p>
+                </article>
+
+                <article>
+                    <span>03</span>
+                    <h3>Thoughtful shopping</h3>
+                    <p>
+                        Search, filter, compare, and build
+                        a cart that suits your routine.
+                    </p>
+                </article>
+
+            </section>
+
+        </section>
+
+
+        <!-- =====================================
+             SHOP VIEW
+        ====================================== -->
+
+        <section
+            class="page-view"
+            id="shop-view"
+            data-view="shop"
+        >
+
+            <header class="shop-header">
+
+                <div>
+
+                    <p class="eyebrow">
+                        THE FULL COLLECTION
+                    </p>
+
+                    <h1>
+                        Shop MIRA
+                    </h1>
+
+                    <p>
+                        Browse thoughtful essentials for
+                        skincare, body, hair, gifting, and more.
+                    </p>
+
+                </div>
+
+
+                <div class="shop-header-art">
+                    <span>M</span>
+                </div>
+
+            </header>
+
+
+            <section class="shop-layout">
+
+                <!-- FILTERS -->
+
+                <aside
+                    class="filters-panel"
+                    id="filters-panel"
+                >
+
+                    <div class="filter-panel-header">
+
+                        <h2>
+                            Filters
+                        </h2>
+
+                        <button
+                            type="button"
+                            id="close-filters-button"
+                        >
+                            ×
+                        </button>
+
+                    </div>
+
+
+                    <div class="filter-group">
+
+                        <label for="product-search">
+                            Search
+                        </label>
+
+                        <div class="search-input-wrap">
+
+                            <input
+                                type="search"
+                                id="product-search"
+                                placeholder="Search products..."
+                                autocomplete="off"
+                            >
+
+                            <span>⌕</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="filter-group">
+
+                        <label>
+                            Category
+                        </label>
+
+                        <div
+                            class="category-filter-list"
+                            id="category-filter-list"
+                        >
+
+                            <button
+                                type="button"
+                                class="filter-option active"
+                                data-category-filter="All"
+                            >
+                                <span>All products</span>
+                                <small>View all</small>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="filter-group">
+
+                        <label>
+                            Price range
+                        </label>
+
+                        <div class="price-inputs">
+
+                            <div>
+                                <span>$</span>
+
+                                <input
+                                    type="number"
+                                    id="minimum-price"
+                                    min="0"
+                                    placeholder="0"
+                                >
+                            </div>
+
+                            <span>to</span>
+
+                            <div>
+                                <span>$</span>
+
+                                <input
+                                    type="number"
+                                    id="maximum-price"
+                                    min="0"
+                                    placeholder="100"
+                                >
+                            </div>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="apply-filter-button"
+                            id="apply-price-button"
+                        >
+                            Apply price
+                        </button>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="clear-filters-button"
+                        id="clear-filters-button"
+                    >
+                        Clear all filters
+                    </button>
+
+                </aside>
+
+
+                <!-- PRODUCTS -->
+
+                <div class="shop-products">
+
+                    <div class="shop-toolbar">
+
+                        <div>
+
+                            <button
+                                type="button"
+                                class="mobile-filter-button"
+                                id="mobile-filter-button"
+                            >
+                                Filters
+                            </button>
+
+                            <span id="product-result-count">
+                                Loading products...
+                            </span>
+
+                        </div>
+
+
+                        <label class="sort-control">
+
+                            <span>Sort by</span>
+
+                            <select id="product-sort">
+                                <option value="featured">
+                                    Featured
+                                </option>
+
+                                <option value="newest">
+                                    Newest
+                                </option>
+
+                                <option value="price-low">
+                                    Price: low to high
+                                </option>
+
+                                <option value="price-high">
+                                    Price: high to low
+                                </option>
+
+                                <option value="name">
+                                    Name
+                                </option>
+                            </select>
+
+                        </label>
+
+                    </div>
+
+
+                    <div
+                        class="product-grid shop-product-grid"
+                        id="shop-product-grid"
+                    ></div>
+
+
+                    <div
+                        class="products-loading"
+                        id="shop-loading"
+                    >
+                        <span></span>
+                        Loading products...
+                    </div>
+
+
+                    <div
+                        class="empty-products hidden"
+                        id="empty-products"
+                    >
+                        <span>◇</span>
+
+                        <h3>
+                            No products found
+                        </h3>
+
+                        <p>
+                            Try a different search,
+                            category, or price range.
+                        </p>
+
+                        <button
+                            type="button"
+                            id="empty-clear-button"
+                        >
+                            Clear filters
+                        </button>
+                    </div>
+
+
+                    <div
+                        class="pagination"
+                        id="product-pagination"
+                    ></div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- =====================================
+             ORDERS VIEW
+        ====================================== -->
+
+        <section
+            class="page-view"
+            id="orders-view"
+            data-view="orders"
+        >
+
+            <header class="account-page-header">
+
+                <p class="eyebrow">
+                    YOUR ACCOUNT
+                </p>
+
+                <h1>
+                    My orders
+                </h1>
+
+                <p>
+                    Review your MIRA test orders
+                    and follow their current status.
+                </p>
+
+            </header>
+
+
+            <section class="orders-section">
+
+                <div
+                    class="orders-list"
+                    id="customer-orders-list"
+                ></div>
+
+
+                <div
+                    class="account-empty hidden"
+                    id="orders-empty"
+                >
+                    <span>□</span>
+
+                    <h2>
+                        No orders yet
+                    </h2>
+
+                    <p>
+                        Your completed test orders
+                        will appear here.
+                    </p>
+
+                    <button
+                        type="button"
+                        class="primary-button"
+                        data-view-link="shop"
+                    >
+                        Start shopping
+                    </button>
+                </div>
+
+
+                <div
+                    class="products-loading hidden"
+                    id="orders-loading"
+                >
+                    <span></span>
+                    Loading your orders...
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- =====================================
+             ADMIN VIEW
+        ====================================== -->
+
+        <section
+            class="page-view"
+            id="admin-view"
+            data-view="admin"
+        >
+
+            <header class="account-page-header admin-page-header">
+
+                <div>
+
+                    <p class="eyebrow">
+                        ADMINISTRATION
+                    </p>
+
+                    <h1>
+                        Store management
+                    </h1>
+
+                    <p>
+                        Manage MIRA products, inventory,
+                        test orders, and fulfillment statuses.
+                    </p>
+
+                </div>
+
+
+                <div class="test-data-badge">
+                    Test store data
+                </div>
+
+            </header>
+
+
+            <!-- ADMIN SUMMARY -->
+
+            <section
+                class="admin-summary-grid"
+                id="admin-summary-grid"
+            >
+
+                <article>
+                    <span>Products</span>
+                    <strong id="summary-products">0</strong>
+                </article>
+
+                <article>
+                    <span>Orders</span>
+                    <strong id="summary-orders">0</strong>
+                </article>
+
+                <article>
+                    <span>Customers</span>
+                    <strong id="summary-customers">0</strong>
+                </article>
+
+                <article>
+                    <span>Test revenue</span>
+                    <strong id="summary-revenue">$0</strong>
+                </article>
+
+                <article>
+                    <span>Low stock</span>
+                    <strong id="summary-low-stock">0</strong>
+                </article>
+
+            </section>
+
+
+            <!-- ADMIN TABS -->
+
+            <div class="admin-tabs">
+
+                <button
+                    type="button"
+                    class="admin-tab active"
+                    data-admin-tab="products"
+                >
+                    Products
+                </button>
+
+                <button
+                    type="button"
+                    class="admin-tab"
+                    data-admin-tab="orders"
+                >
+                    Orders
+                </button>
+
+                <button
+                    type="button"
+                    class="admin-tab"
+                    data-admin-tab="payment"
+                >
+                    Payment flow
+                </button>
+
+            </div>
+
+
+            <!-- ADMIN PRODUCTS -->
+
+            <section
+                class="admin-panel active-admin-panel"
+                id="admin-products-panel"
+                data-admin-panel="products"
+            >
+
+                <div class="admin-panel-heading">
+
+                    <div>
+                        <h2>
+                            Product management
+                        </h2>
+
+                        <p>
+                            Create, edit, remove,
+                            and manage product stock.
+                        </p>
+                    </div>
+
+                    <button
+                        type="button"
+                        class="primary-button"
+                        id="add-product-button"
+                    >
+                        + Add product
+                    </button>
+
+                </div>
+
+
+                <div class="admin-table-wrap">
+
+                    <table class="admin-table">
+
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Category</th>
+                                <th>Price</th>
+                                <th>Stock</th>
+                                <th>Flags</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="admin-products-body"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- ADMIN ORDERS -->
+
+            <section
+                class="admin-panel"
+                id="admin-orders-panel"
+                data-admin-panel="orders"
+            >
+
+                <div class="admin-panel-heading">
+
+                    <div>
+                        <h2>
+                            Order management
+                        </h2>
+
+                        <p>
+                            Review customer test orders
+                            and update fulfillment status.
+                        </p>
+                    </div>
+
+
+                    <select id="admin-order-filter">
+                        <option value="All">
+                            All statuses
+                        </option>
+
+                        <option value="Processing">
+                            Processing
+                        </option>
+
+                        <option value="Shipped">
+                            Shipped
+                        </option>
+
+                        <option value="Delivered">
+                            Delivered
+                        </option>
+
+                        <option value="Canceled">
+                            Canceled
+                        </option>
+                    </select>
+
+                </div>
+
+
+                <div
+                    class="admin-orders-list"
+                    id="admin-orders-list"
+                ></div>
+
+            </section>
+
+
+            <!-- PAYMENT FLOW -->
+
+            <section
+                class="admin-panel"
+                id="admin-payment-panel"
+                data-admin-panel="payment"
+            >
+
+                <div class="payment-explanation">
+
+                    <div class="payment-flow-heading">
+
+                        <div>
+                            <p class="eyebrow">
+                                PAYMENT STATUS HANDLING
+                            </p>
+
+                            <h2>
+                                Mock sandbox workflow
+                            </h2>
+                        </div>
+
+                        <span>
+                            NO REAL MONEY
+                        </span>
+
+                    </div>
+
+
+                    <div
+                        class="payment-flow-steps"
+                        id="payment-flow-steps"
+                    ></div>
+
+
+                    <div class="webhook-explanation">
+
+                        <h3>
+                            Production webhook explanation
+                        </h3>
+
+                        <div
+                            id="webhook-flow-steps"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <strong>
+                    MIRA<span>.</span>
+                </strong>
+
+                <p>
+                    Thoughtful beauty and self-care
+                    for everyday routines.
+                </p>
+
+                <div class="footer-test-notice">
+                    Student project · Sandbox checkout only
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <h3>Shop</h3>
+
+                <button
+                    type="button"
+                    data-view-link="shop"
+                >
+                    Shop all
+                </button>
+
+                <button
+                    type="button"
+                    data-category-link="Skincare"
+                >
+                    Skincare
+                </button>
+
+                <button
+                    type="button"
+                    data-category-link="Body"
+                >
+                    Body
+                </button>
+
+                <button
+                    type="button"
+                    data-category-link="Hair"
+                >
+                    Hair
+                </button>
+
+            </div>
+
+
+            <div>
+
+                <h3>Account</h3>
+
+                <button
+                    type="button"
+                    id="footer-account-button"
+                >
+                    My account
+                </button>
+
+                <button
+                    type="button"
+                    id="footer-orders-button"
+                >
+                    My orders
+                </button>
+
+                <button
+                    type="button"
+                    id="footer-cart-button"
+                >
+                    Shopping bag
+                </button>
+
+            </div>
+
+
+            <div>
+
+                <h3>Project</h3>
+
+                <p>
+                    Built as a full-stack e-commerce
+                    internship project using Node.js,
+                    Express, MongoDB, and test payments.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 MIRA. Student demonstration project.
+            </span>
+
+            <span>
+                No real purchases or payments.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         CART DRAWER
+    ========================================== -->
+
+    <div
+        class="drawer-backdrop hidden"
+        id="cart-backdrop"
+    ></div>
+
+
+    <aside
+        class="cart-drawer"
+        id="cart-drawer"
+        aria-label="Shopping bag"
+    >
+
+        <div class="drawer-header">
+
+            <div>
+                <p class="eyebrow">
+                    YOUR SELECTION
+                </p>
+
+                <h2>
+                    Shopping bag
+                </h2>
+            </div>
+
+            <button
+                type="button"
+                class="drawer-close-button"
+                id="close-cart-button"
+                aria-label="Close shopping bag"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div
+            class="cart-items"
+            id="cart-items"
+        ></div>
+
+
+        <div
+            class="cart-empty"
+            id="cart-empty"
+        >
+            <span>◇</span>
+
+            <h3>
+                Your bag is empty
+            </h3>
+
+            <p>
+                Add a few MIRA essentials
+                to begin your test order.
+            </p>
+
+            <button
+                type="button"
+                class="primary-button"
+                id="empty-cart-shop-button"
+            >
+                Start shopping
+            </button>
+        </div>
+
+
+        <div
+            class="cart-summary hidden"
+            id="cart-summary"
+        >
+
+            <div>
+                <span>Subtotal</span>
+                <strong id="cart-subtotal">$0.00</strong>
+            </div>
+
+            <p>
+                Shipping and totals are calculated
+                during sandbox checkout.
+            </p>
+
+            <button
+                type="button"
+                class="checkout-button"
+                id="checkout-button"
+            >
+                Continue to test checkout
+                <span>→</span>
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =========================================
+         PRODUCT MODAL
+    ========================================== -->
+
+    <div
+        class="modal-backdrop hidden"
+        id="product-modal-backdrop"
+    >
+
+        <section
+            class="product-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="product-modal-name"
+        >
+
+            <button
+                type="button"
+                class="modal-close-button"
+                id="close-product-modal"
+                aria-label="Close product details"
+            >
+                ×
+            </button>
+
+
+            <div class="product-modal-image">
+
+                <img
+                    id="product-modal-image"
+                    src=""
+                    alt=""
+                >
+
+                <span
+                    class="product-modal-badge"
+                    id="product-modal-badge"
+                ></span>
+
+            </div>
+
+
+            <div class="product-modal-content">
+
+                <p
+                    class="product-modal-category"
+                    id="product-modal-category"
+                ></p>
+
+                <h2 id="product-modal-name"></h2>
+
+
+                <div class="product-modal-price">
+
+                    <strong id="product-modal-price"></strong>
+
+                    <del id="product-modal-compare"></del>
+
+                </div>
+
+
+                <p
+                    class="product-modal-description"
+                    id="product-modal-description"
+                ></p>
+
+
+                <ul
+                    class="product-details-list"
+                    id="product-details-list"
+                ></ul>
+
+
+                <div class="product-stock-row">
+
+                    <span
+                        class="stock-dot"
+                        id="product-stock-dot"
+                    ></span>
+
+                    <span id="product-stock-text"></span>
+
+                </div>
+
+
+                <div class="product-purchase-row">
+
+                    <div class="quantity-control">
+
+                        <button
+                            type="button"
+                            id="product-quantity-minus"
+                            aria-label="Decrease quantity"
+                        >
+                            −
+                        </button>
+
+                        <span id="product-quantity-value">
+                            1
+                        </span>
+
+                        <button
+                            type="button"
+                            id="product-quantity-plus"
+                            aria-label="Increase quantity"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="add-to-cart-button"
+                        id="product-add-button"
+                    >
+                        Add to bag
+                    </button>
+
+                </div>
+
+
+                <div class="product-service-note">
+
+                    <span>✦</span>
+
+                    <p>
+                        This is a demonstration store.
+                        Checkout uses a mock test payment
+                        and will not charge real money.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- =========================================
+         AUTH MODAL
+    ========================================== -->
+
+    <div
+        class="modal-backdrop hidden"
+        id="auth-modal-backdrop"
+    >
+
+        <section
+            class="auth-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="auth-modal-title"
+        >
+
+            <button
+                type="button"
+                class="modal-close-button"
+                id="close-auth-modal"
+                aria-label="Close account window"
+            >
+                ×
+            </button>
+
+
+            <div class="auth-modal-brand">
+
+                <strong>
+                    MIRA<span>.</span>
+                </strong>
+
+                <small>
+                    BEAUTY & SELF-CARE
+                </small>
+
+            </div>
+
+
+            <div class="auth-tabs">
+
+                <button
+                    type="button"
+                    class="auth-tab active"
+                    id="login-tab"
+                >
+                    Log in
+                </button>
+
+                <button
+                    type="button"
+                    class="auth-tab"
+                    id="register-tab"
+                >
+                    Create account
+                </button>
+
+            </div>
+
+
+            <!-- LOGIN -->
+
+            <form
+                class="auth-form"
+                id="login-form"
+            >
+
+                <p class="eyebrow">
+                    WELCOME BACK
+                </p>
+
+                <h2 id="auth-modal-title">
+                    Continue your routine.
+                </h2>
+
+                <p>
+                    Log in to checkout and view
+                    your private test-order history.
+                </p>
+
+
+                <label for="login-email">
+                    Email address
+                </label>
+
+                <input
+                    type="email"
+                    id="login-email"
+                    autocomplete="email"
+                    required
+                    placeholder="you@example.com"
+                >
+
+
+                <label for="login-password">
+                    Password
+                </label>
+
+                <div class="password-input">
+
+                    <input
+                        type="password"
+                        id="login-password"
+                        autocomplete="current-password"
+                        required
+                        placeholder="Enter your password"
+                    >
+
+                    <button
+                        type="button"
+                        data-password-target="login-password"
+                    >
+                        Show
+                    </button>
+
+                </div>
+
+
+                <p
+                    class="form-message"
+                    id="login-message"
+                    role="alert"
+                ></p>
+
+
+                <button
+                    type="submit"
+                    class="auth-submit-button"
+                >
+                    Log in
+                    <span>→</span>
+                </button>
+
+            </form>
+
+
+            <!-- REGISTER -->
+
+            <form
+                class="auth-form hidden"
+                id="register-form"
+            >
+
+                <p class="eyebrow">
+                    JOIN MIRA
+                </p>
+
+                <h2>
+                    Create your account.
+                </h2>
+
+                <p>
+                    Save your identity for checkout
+                    and privately access your orders.
+                </p>
+
+
+                <label for="register-name">
+                    Full name
+                </label>
+
+                <input
+                    type="text"
+                    id="register-name"
+                    autocomplete="name"
+                    required
+                    minlength="2"
+                    maxlength="80"
+                    placeholder="Your full name"
+                >
+
+
+                <label for="register-email">
+                    Email address
+                </label>
+
+                <input
+                    type="email"
+                    id="register-email"
+                    autocomplete="email"
+                    required
+                    placeholder="you@example.com"
+                >
+
+
+                <label for="register-password">
+                    Password
+                </label>
+
+                <div class="password-input">
+
+                    <input
+                        type="password"
+                        id="register-password"
+                        autocomplete="new-password"
+                        required
+                        minlength="8"
+                        maxlength="128"
+                        placeholder="At least 8 characters"
+                    >
+
+                    <button
+                        type="button"
+                        data-password-target="register-password"
+                    >
+                        Show
+                    </button>
+
+                </div>
+
+
+                <label for="register-confirm">
+                    Confirm password
+                </label>
+
+                <div class="password-input">
+
+                    <input
+                        type="password"
+                        id="register-confirm"
+                        autocomplete="new-password"
+                        required
+                        minlength="8"
+                        maxlength="128"
+                        placeholder="Repeat your password"
+                    >
+
+                    <button
+                        type="button"
+                        data-password-target="register-confirm"
+                    >
+                        Show
+                    </button>
+
+                </div>
+
+
+                <p
+                    class="form-message"
+                    id="register-message"
+                    role="alert"
+                ></p>
+
+
+                <button
+                    type="submit"
+                    class="auth-submit-button"
+                >
+                    Create account
+                    <span>→</span>
+                </button>
+
+            </form>
+
+        </section>
+
+    </div>
+
+
+    <!-- =========================================
+         ACCOUNT MENU
+    ========================================== -->
+
+    <div
+        class="account-menu hidden"
+        id="account-menu"
+    >
+
+        <div class="account-menu-header">
+
+            <span id="account-avatar">
+                U
+            </span>
+
+            <div>
+                <strong id="account-name">
+                    Customer
+                </strong>
+
+                <small id="account-email"></small>
+            </div>
+
+        </div>
+
+
+        <button
+            type="button"
+            id="account-orders-button"
+        >
+            My orders
+            <span>→</span>
+        </button>
+
+
+        <button
+            type="button"
+            class="hidden"
+            id="account-admin-button"
+        >
+            Admin dashboard
+            <span>→</span>
+        </button>
+
+
+        <button
+            type="button"
+            class="logout-menu-button"
+            id="logout-button"
+        >
+            Log out
+        </button>
+
+    </div>
+
+
+    <!-- =========================================
+         CHECKOUT MODAL
+    ========================================== -->
+
+    <div
+        class="modal-backdrop hidden"
+        id="checkout-modal-backdrop"
+    >
+
+        <section
+            class="checkout-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="checkout-title"
+        >
+
+            <button
+                type="button"
+                class="modal-close-button"
+                id="close-checkout-modal"
+                aria-label="Close checkout"
+            >
+                ×
+            </button>
+
+
+            <div class="checkout-heading">
+
+                <div>
+
+                    <p class="eyebrow">
+                        TEST CHECKOUT
+                    </p>
+
+                    <h2 id="checkout-title">
+                        Complete your test order
+                    </h2>
+
+                    <p>
+                        Shipping information is stored
+                        with your order in MongoDB.
+                    </p>
+
+                </div>
+
+
+                <span class="sandbox-badge">
+                    SANDBOX · NO REAL PAYMENT
+                </span>
+
+            </div>
+
+
+            <div class="checkout-layout">
+
+                <form id="checkout-form">
+
+                    <section class="checkout-form-section">
+
+                        <div class="checkout-section-heading">
+
+                            <span>01</span>
+
+                            <div>
+                                <h3>
+                                    Shipping information
+                                </h3>
+
+                                <p>
+                                    Enter the delivery details
+                                    for this demonstration order.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="checkout-field-grid">
+
+                            <label>
+                                Full name
+
+                                <input
+                                    type="text"
+                                    id="checkout-name"
+                                    required
+                                    maxlength="80"
+                                >
+                            </label>
+
+
+                            <label>
+                                Email address
+
+                                <input
+                                    type="email"
+                                    id="checkout-email"
+                                    required
+                                >
+                            </label>
+
+
+                            <label>
+                                Phone number
+
+                                <input
+                                    type="tel"
+                                    id="checkout-phone"
+                                    required
+                                    maxlength="30"
+                                >
+                            </label>
+
+
+                            <label>
+                                Country
+
+                                <input
+                                    type="text"
+                                    id="checkout-country"
+                                    required
+                                    maxlength="80"
+                                    value="Egypt"
+                                >
+                            </label>
+
+
+                            <label class="full-field">
+                                Address
+
+                                <input
+                                    type="text"
+                                    id="checkout-address"
+                                    required
+                                    maxlength="150"
+                                >
+                            </label>
+
+
+                            <label>
+                                City
+
+                                <input
+                                    type="text"
+                                    id="checkout-city"
+                                    required
+                                    maxlength="80"
+                                >
+                            </label>
+
+
+                            <label>
+                                Postal code
+
+                                <input
+                                    type="text"
+                                    id="checkout-postal"
+                                    maxlength="20"
+                                >
+                            </label>
+
+                        </div>
+
+                    </section>
+
+
+                    <section class="checkout-form-section">
+
+                        <div class="checkout-section-heading">
+
+                            <span>02</span>
+
+                            <div>
+                                <h3>
+                                    Test payment
+                                </h3>
+
+                                <p>
+                                    These test fields do not
+                                    process or charge real cards.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="sandbox-payment-card">
+
+                            <div class="sandbox-payment-top">
+
+                                <strong>
+                                    MIRA TEST PAY
+                                </strong>
+
+                                <span>
+                                    TEST MODE
+                                </span>
+
+                            </div>
+
+
+                            <label>
+                                Test card number
+
+                                <input
+                                    type="text"
+                                    id="test-card-number"
+                                    value="4242 4242 4242 4242"
+                                    readonly
+                                >
+                            </label>
+
+
+                            <div class="payment-small-fields">
+
+                                <label>
+                                    Expiry
+
+                                    <input
+                                        type="text"
+                                        value="12/30"
+                                        readonly
+                                    >
+                                </label>
+
+                                <label>
+                                    CVC
+
+                                    <input
+                                        type="text"
+                                        value="123"
+                                        readonly
+                                    >
+                                </label>
+
+                            </div>
+
+
+                            <p>
+                                The server creates a mock test-payment
+                                reference and records a successful payment
+                                event. No external card processor is contacted.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <p
+                        class="form-message"
+                        id="checkout-message"
+                        role="alert"
+                    ></p>
+
+
+                    <button
+                        type="submit"
+                        class="place-order-button"
+                        id="place-order-button"
+                    >
+                        Place test order
+                        <span>→</span>
+                    </button>
+
+                </form>
+
+
+                <aside class="checkout-summary">
+
+                    <p class="eyebrow">
+                        ORDER SUMMARY
+                    </p>
+
+                    <div
+                        class="checkout-items"
+                        id="checkout-items"
+                    ></div>
+
+
+                    <div class="checkout-totals">
+
+                        <div>
+                            <span>Subtotal</span>
+                            <strong id="checkout-subtotal">
+                                $0.00
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>Shipping</span>
+                            <strong id="checkout-shipping">
+                                $0.00
+                            </strong>
+                        </div>
+
+                        <div class="checkout-total-row">
+                            <span>Total</span>
+                            <strong id="checkout-total">
+                                $0.00
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="checkout-security-note">
+
+                        <span>✓</span>
+
+                        <p>
+                            Demonstration checkout only.
+                            No real money is charged.
+                        </p>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- =========================================
+         ORDER CONFIRMATION
+    ========================================== -->
+
+    <div
+        class="modal-backdrop hidden"
+        id="confirmation-modal-backdrop"
+    >
+
+        <section
+            class="confirmation-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="confirmation-title"
+        >
+
+            <div class="confirmation-mark">
+                ✓
+            </div>
+
+            <p class="eyebrow">
+                TEST ORDER CONFIRMED
+            </p>
+
+            <h2 id="confirmation-title">
+                Your order is confirmed.
+            </h2>
+
+            <p>
+                MIRA recorded the order and successful
+                mock payment. No real money was charged.
+            </p>
+
+
+            <div class="confirmation-number">
+
+                <span>Order number</span>
+
+                <strong id="confirmation-order-number">
+                    MIRA-0000
+                </strong>
+
+            </div>
+
+
+            <div class="confirmation-details">
+
+                <div>
+                    <span>Payment</span>
+                    <strong>Test payment successful</strong>
+                </div>
+
+                <div>
+                    <span>Status</span>
+                    <strong>Processing</strong>
+                </div>
+
+                <div>
+                    <span>Total</span>
+                    <strong id="confirmation-total">$0.00</strong>
+                </div>
+
+            </div>
+
+
+            <div class="confirmation-actions">
+
+                <button
+                    type="button"
+                    class="primary-button"
+                    id="confirmation-orders-button"
+                >
+                    View my orders
+                </button>
+
+                <button
+                    type="button"
+                    class="text-button"
+                    id="confirmation-shop-button"
+                >
+                    Continue shopping
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- =========================================
+         ORDER DETAILS MODAL
+    ========================================== -->
+
+    <div
+        class="modal-backdrop hidden"
+        id="order-details-backdrop"
+    >
+
+        <section
+            class="order-details-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="order-details-title"
+        >
+
+            <button
+                type="button"
+                class="modal-close-button"
+                id="close-order-details"
+            >
+                ×
+            </button>
+
+
+            <div
+                id="order-details-content"
+            ></div>
+
+        </section>
+
+    </div>
+
+
+    <!-- =========================================
+         PRODUCT ADMIN MODAL
+    ========================================== -->
+
+    <div
+        class="modal-backdrop hidden"
+        id="admin-product-backdrop"
+    >
+
+        <section
+            class="admin-product-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="admin-product-title"
+        >
+
+            <button
+                type="button"
+                class="modal-close-button"
+                id="close-admin-product-modal"
+            >
+                ×
+            </button>
+
+
+            <div class="admin-product-heading">
+
+                <p class="eyebrow">
+                    PRODUCT MANAGEMENT
+                </p>
+
+                <h2 id="admin-product-title">
+                    Add product
+                </h2>
+
+                <p>
+                    Create or update a product
+                    in the MIRA catalog.
+                </p>
+
+            </div>
+
+
+            <form id="admin-product-form">
+
+                <input
+                    type="hidden"
+                    id="admin-product-id"
+                >
+
+
+                <div class="admin-form-grid">
+
+                    <label>
+                        Product name
+
+                        <input
+                            type="text"
+                            id="admin-product-name"
+                            required
+                            maxlength="100"
+                        >
+                    </label>
+
+
+                    <label>
+                        Category
+
+                        <select
+                            id="admin-product-category"
+                            required
+                        >
+                            <option value="Skincare">
+                                Skincare
+                            </option>
+
+                            <option value="Body">
+                                Body
+                            </option>
+
+                            <option value="Hair">
+                                Hair
+                            </option>
+
+                            <option value="Gift Sets">
+                                Gift Sets
+                            </option>
+
+                            <option value="Accessories">
+                                Accessories
+                            </option>
+                        </select>
+                    </label>
+
+
+                    <label>
+                        Price
+
+                        <input
+                            type="number"
+                            id="admin-product-price"
+                            min="0.01"
+                            step="0.01"
+                            required
+                        >
+                    </label>
+
+
+                    <label>
+                        Compare-at price
+
+                        <input
+                            type="number"
+                            id="admin-product-compare-price"
+                            min="0"
+                            step="0.01"
+                        >
+                    </label>
+
+
+                    <label>
+                        Stock
+
+                        <input
+                            type="number"
+                            id="admin-product-stock"
+                            min="0"
+                            step="1"
+                            required
+                        >
+                    </label>
+
+
+                    <label>
+                        Badge
+
+                        <input
+                            type="text"
+                            id="admin-product-badge"
+                            maxlength="40"
+                            placeholder="New, Best Seller..."
+                        >
+                    </label>
+
+
+                    <label class="full-field">
+                        Image URL
+
+                        <input
+                            type="url"
+                            id="admin-product-image"
+                            maxlength="1000"
+                        >
+                    </label>
+
+
+                    <label class="full-field">
+                        Description
+
+                        <textarea
+                            id="admin-product-description"
+                            rows="4"
+                            required
+                            maxlength="600"
+                        ></textarea>
+                    </label>
+
+
+                    <label class="full-field">
+                        Product details
+
+                        <textarea
+                            id="admin-product-details"
+                            rows="4"
+                            placeholder="Enter one detail per line"
+                        ></textarea>
+                    </label>
+
+                </div>
+
+
+                <div class="admin-checkboxes">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            id="admin-product-featured"
+                        >
+
+                        Featured product
+                    </label>
+
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            id="admin-product-new"
+                        >
+
+                        New arrival
+                    </label>
+
+                </div>
+
+
+                <p
+                    class="form-message"
+                    id="admin-product-message"
+                    role="alert"
+                ></p>
+
+
+                <button
+                    type="submit"
+                    class="primary-button"
+                    id="save-admin-product-button"
+                >
+                    Save product
+                </button>
+
+            </form>
+
+        </section>
+
+    </div>
+
+
+    <!-- =========================================
+         CONFIRMATION DIALOG
+    ========================================== -->
+
+    <div
+        class="modal-backdrop hidden"
+        id="confirm-dialog-backdrop"
+    >
+
+        <section
+            class="confirm-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="confirm-dialog-title"
+        >
+
+            <span class="confirm-dialog-mark">
+                !
+            </span>
+
+            <h2 id="confirm-dialog-title">
+                Confirm action
+            </h2>
+
+            <p id="confirm-dialog-message">
+                Are you sure?
+            </p>
+
+
+            <div>
+
+                <button
+                    type="button"
+                    class="secondary-button"
+                    id="confirm-dialog-cancel"
+                >
+                    Cancel
+                </button>
+
+                <button
+                    type="button"
+                    class="danger-button"
+                    id="confirm-dialog-confirm"
+                >
+                    Confirm
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- =========================================
+         TOAST
+    ========================================== -->
+
+    <div
+        class="toast"
+        id="toast"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
